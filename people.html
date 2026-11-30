@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People · MFDL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="people">
+<section class="phead"><img src="img/p-coalesce.webp" alt="" style="object-position:50% 40%"><div class="wrap">
+ <h1>People</h1>
+</div></section>
+<section class="band"><div class="wrap two">
+ <div>
+  <h2>Principal Investigator</h2>
+  <div class="prof" style="margin-top:28px"><div class="av">SS</div><div><h3><span class="ko">신승원 교수</span><span class="en">Prof. Seungwon Shin</span></h3><div style="color:var(--mute)"><span class="ko">홍익대학교 기계시스템디자인공학과</span><span class="en">Mechanical &amp; System Design Engineering, Hongik University</span></div></div></div>
+  <ul class="cv">
+   <li><b>2017–</b><span class="ko">홍익대학교 교수 (2005년 부임)</span><span class="en">Professor, Hongik University (since 2005)</span></li>
+   <li><b>2002–2005</b><span class="ko">Georgia Tech 박사후연구원·연구원</span><span class="en">Postdoc and research engineer, Georgia Tech</span></li>
+   <li><b>2002</b><span class="ko">Ph.D., Georgia Tech (지도교수 D. Juric)</span><span class="en">Ph.D., Georgia Tech (advisor D. Juric)</span></li>
+   <li><b>1995, 1998</b><span class="ko">학사·석사, 서울대학교 기계공학</span><span class="en">B.S. and M.S., Seoul National University</span></li>
+  </ul>
+ </div>
+ <div>
+  <h2>Members</h2>
+  <div id="members" style="margin-top:28px"></div>
+  <h2 style="margin-top:48px">Collaborators</h2>
+  <ul class="cv">
+   <li><b>LISN-CNRS</b><span>J. Chergui, D. Juric — BLUE</span></li>
+   <li><b>Imperial</b><span>O. K. Matar group</span></li>
+  </ul>
+ </div>
+</div></section>
+<script>
+{
+ const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ const el=document.getElementById('members');
+ const card=m=>'<li><b>'+esc(m.name_en)+'</b><span>'+(m.name_ko?'<span class="ko">'+esc(m.name_ko)+'</span>':'')+(m.topic?' '+esc(m.topic):'')+(m.year?' · '+esc(m.year):'')+'</span></li>';
+ fetch('data/members.json').then(r=>r.json()).then(d=>{
+  const g=d.groups.filter(x=>x.members.length);
+  let h=g.map(x=>'<h3 style="margin-top:20px">'+esc(x.title)+'</h3><ul class="cv mem">'+x.members.map(card).join('')+'</ul>').join('');
+  if(d.alumni&&d.alumni.length)h+='<h3 style="margin-top:28px">Alumni</h3><ul class="cv mem">'+d.alumni.map(card).join('')+'</ul>';
+  el.innerHTML=h||'<div class="ph"><span class="ko">구성원 명단은 연구실 현황 문서가 들어오면 자동으로 채워집니다.</span><span class="en">The member list will be filled in automatically from the lab status file.</span></div>';
+ }).catch(()=>{el.innerHTML='<p class="note">Could not load members.</p>'});
+}
+</script>
+<script src="site.js"></script>
+</body>
+</html>

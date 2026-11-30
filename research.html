@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · MFDL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="research">
+
+<section class="phead"><img src="img/p-medusa.webp" alt=""><div class="wrap">
+ <h1>Research</h1>
+ <p><span class="ko">표면장력이 지배하는 미세 영역에서 접촉선과 계면활성제를 포함한 복잡한 계면 현상의 수치모델을 개발합니다.</span><span class="en">We develop numerical models for complex interfacial phenomena — contact lines, surfactants — in the capillarity-dominated small-scale regime.</span></p>
+ <div class="jump"><a href="#r-contact">Contact Lines</a><a href="#r-surfactant">Surfactants</a><a href="#r-micro">Microfluidics</a><a href="#r-faraday">Faraday Waves</a><a href="#r-solid">Drop–Solid</a><a href="#r-methods">Methods</a><a href="#r-splash">Splashes &amp; Jets</a><a href="blue.html">BLUE Solver</a></div>
+</div></section>
+
+<section class="band dark" style="padding-top:clamp(36px,4vw,56px);padding-bottom:clamp(36px,4vw,56px)"><div class="wrap">
+ <div class="scale" aria-label="Weber number focus">
+  <div class="hd"><b>Where Capillarity Beats Inertia</b><span>We = ρU²L/σ</span></div>
+  <div class="track"><div class="focusband">Core Focus · Capillarity-Dominated</div></div>
+  <div class="ticks"><span style="left:0">10⁻²</span><span style="left:20%">10⁻¹</span><span style="left:40%">1</span><span style="left:60%">10</span><span style="left:80%">10²</span><span style="left:100%">10³</span></div>
+  <div class="marks">
+   <div class="mk"><i style="left:16%"></i><span style="left:calc(16% + 14px)"><span class="ko">진동 기판 위 액적 · 동적 접촉선 · 미세유로</span><span class="en">Vibrated drops · dynamic contact lines · microchannels</span></span></div>
+   <div class="mk"><i style="left:36%"></i><span style="left:calc(36% + 14px)"><span class="ko">계면활성제 핀치오프 · 마랑고니 유동</span><span class="en">Surfactant pinch-off · Marangoni flows</span></span></div>
+   <div class="mk"><i style="left:54%"></i><span style="left:calc(54% + 14px)"><span class="ko">저 We 액적 퍼짐·반발, 액적–입자 충돌</span><span class="en">Low-We spreading, rebound, drop–particle collision</span></span></div>
+   <div class="mk dim"><i style="left:90%"></i><span style="right:calc(10% + 14px)"><span class="ko">스플래시·난류 제트 (공동연구)</span><span class="en">Splashes, turbulent jets (collaborations)</span></span></div>
+  </div>
+  <ul class="legend"><li><span class="ko">We ≲ 1: 진동 액적, 접촉선, 미세유로, 계면활성제</span><span class="en">We ≲ 1: vibrated drops, contact lines, microchannels, surfactants</span></li><li><span class="ko">We ~ 1–30: 저 We 퍼짐·반발, 액적–입자 충돌</span><span class="en">We ~ 1–30: spreading, rebound, drop–particle</span></li><li><span class="ko">We ≫ 100: 스플래시·제트 (공동연구)</span><span class="en">We ≫ 100: splashes, jets (collaborations)</span></li></ul>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+
+ <article class="chap" id="r-contact">
+  <div class="txt"><div><div class="num">Core Research</div><h2>Contact Lines &amp; Wetting</h2>
+   <p><span class="ko">고체 표면 위 액적의 움직임은 접촉선에서 결정됩니다. 전진·후퇴 접촉각과 이력을 포함한 동적 접촉 모델을 개발하고, 미세 액적의 퍼짐·반발·도약을 계산합니다.</span><span class="en">A drop's motion on a solid is decided at the contact line. We develop dynamic contact models with advancing/receding angles and hysteresis, and compute how small drops spread, rebound and jump.</span></p></div>
+   <ul>
+    <li><span class="ko">동적 계면 접촉 모델 — <em>Theor. Comput. Fluid Dyn.</em> 2018</span><span class="en">Dynamic interface contact model — <em>Theor. Comput. Fluid Dyn.</em> 2018</span></li>
+    <li><span class="ko">진동 기판 위 액적: 흔들림, 걷기, 오르기, 튀어오르기</span><span class="en">Drops on vibrated substrates: shaking, walking, climbing, shooting</span></li>
+    <li><span class="ko">We &lt; 10 액적 퍼짐의 에너지와 모세관파 — <em>Phys. Fluids</em> 2023</span><span class="en">Spreading energetics and capillary waves at We &lt; 10 — <em>Phys. Fluids</em> 2023</span></li>
+    <li><span class="ko">응축 액적의 합체 유도 도약 — <em>Appl. Phys. Lett.</em> 2013</span><span class="en">Coalescence-induced jumping drops — <em>Appl. Phys. Lett.</em> 2013</span></li>
+   </ul></div>
+  <div class="vg" data-g="contact"></div>
+ </article>
+
+ <article class="chap" id="r-surfactant">
+  <div class="txt"><div><div class="num">Core Research</div><h2>Surfactants, Marangoni Stresses &amp; Surface Viscosity</h2>
+   <p><span class="ko">계면활성제는 표면장력을 바꾸고 계면을 따라 응력을 만듭니다. 가용성 계면활성제 수송과 표면 점성까지 포함한 모델로 핀치오프, 액적 분열, 기포 파열, 액막 유동을 해석합니다.</span><span class="en">Surfactants change surface tension and create stresses along the interface. With models for soluble surfactant transport and surface viscosity we study pinch-off, drop breakup, bubble bursting and film flows.</span></p></div>
+   <ul>
+    <li><span class="ko">가용성 계면활성제 하이브리드 기법 — <em>J. Comput. Phys.</em> 2018</span><span class="en">Hybrid method for soluble surfactants — <em>J. Comput. Phys.</em> 2018</span></li>
+    <li><span class="ko">표면 점성 효과의 직접수치해석 — <em>J. Comput. Phys.</em> 2026</span><span class="en">Surface viscous effects in DNS — <em>J. Comput. Phys.</em> 2026</span></li>
+    <li><span class="ko">모세관 내 자기상사 핀치오프 — <em>J. Fluid Mech.</em> 2026</span><span class="en">Self-similar pinch-off in a capillary tube — <em>J. Fluid Mech.</em> 2026</span></li>
+    <li><span class="ko">계면활성제 액막 위 액적 충돌 — <em>J. Fluid Mech.</em> 961 표지 (2023)</span><span class="en">Drop impact on surfactant-laden films — <em>J. Fluid Mech.</em> 961 cover (2023)</span></li>
+   </ul></div>
+  <div class="vg" data-g="surf"></div>
+ </article>
+
+ <article class="chap" id="r-micro">
+  <div class="txt"><div><div class="num">Microfluidics</div><h2>Multiphase Flow in Microchannels</h2>
+   <p><span class="ko">교차·T자 접합부에서의 액적 생성, 캡슐화, 점성 접힘처럼 모세관력이 지배하는 미세유로 현상을 계산하고 실험과 비교합니다.</span><span class="en">We compute capillarity-dominated microchannel flows — droplet generation at cross and T junctions, encapsulation, viscous folding — and compare them with experiments.</span></p></div>
+   <ul>
+    <li><span class="ko">복잡한 미세유로의 비혼합 액-액 유동 — <em>Microfluid. Nanofluid.</em> 2018</span><span class="en">Immiscible liquid–liquid flow in complex microchannels — <em>Microfluid. Nanofluid.</em> 2018</span></li>
+    <li><span class="ko">확대 미세유로의 3차원 점성 접힘 — <em>Microfluid. Nanofluid.</em> 2016</span><span class="en">3D viscous folding in diverging microchannels — <em>Microfluid. Nanofluid.</em> 2016</span></li>
+    <li><span class="ko">미세유로 액적 생성에 대한 계면활성제 효과 — <em>J. Fluid Mech.</em> 2023</span><span class="en">Surfactant effects on drop formation in a microchannel — <em>J. Fluid Mech.</em> 2023</span></li>
+   </ul></div>
+  <div class="vg" data-g="micro"></div>
+ </article>
+
+ <article class="chap" id="r-faraday">
+  <div class="txt"><div><div class="num">Interfacial Instability</div><h2>Faraday Waves &amp; Vibrated Drops</h2>
+   <p><span class="ko">진동으로 들뜬 계면은 정사각형, 초격자, 메두사 모양의 패턴을 만듭니다. 구형 액적과 고착 액적 위 패러데이 파, 그리고 계면활성제가 패턴을 바꾸는 과정을 계산합니다.</span><span class="en">Vibrated interfaces form squares, superlattices and medusa-like patterns. We compute Faraday waves on spherical and sessile drops and how surfactants reshape the patterns.</span></p></div>
+   <ul>
+    <li><span class="ko">구 위의 패러데이 불안정 — <em>J. Fluid Mech.</em> 2019</span><span class="en">Faraday instability on a sphere — <em>J. Fluid Mech.</em> 2019</span></li>
+    <li><span class="ko">진동 고착 액적의 축대칭·방위각 파 — <em>Phys. Rev. Fluids</em> 2023</span><span class="en">Axisymmetric and azimuthal waves on a vibrated sessile drop — <em>Phys. Rev. Fluids</em> 2023</span></li>
+    <li>Drop Medusa — <em>Phys. Rev. Fluids</em> 2024</li>
+    <li><span class="ko">마랑고니가 만드는 패턴·능선·언덕 — <em>J. Fluid Mech.</em> 2025</span><span class="en">Marangoni-driven patterns, ridges and hills — <em>J. Fluid Mech.</em> 2025</span></li>
+   </ul></div>
+  <div class="vg" data-g="faraday"></div>
+ </article>
+
+ <article class="chap" id="r-solid">
+  <div class="txt"><div><div class="num">Applications</div><h2>Drop–Solid &amp; Particle Interaction</h2>
+   <p><span class="ko">구형 입자, 와이어, 기둥, 유연한 판 위에 떨어지는 액적의 충돌 결과를 지도로 정리하고 데이터 기반 예측 모델로 연결합니다.</span><span class="en">We map the outcomes of drops hitting spheres, wires, pillars and flexible plates, and turn them into data-driven prediction models.</span></p></div>
+   <ul>
+    <li><span class="ko">액적–구형 입자 충돌 결과 지도 — <em>Int. J. Multiphase Flow</em> 2021</span><span class="en">Drop–particle collision outcome map — <em>Int. J. Multiphase Flow</em> 2021</span></li>
+    <li><span class="ko">저 We 액적–입자 충돌의 최대 퍼짐 — <em>Phys. Fluids</em> 2022</span><span class="en">Maximal spreading in low-We drop–particle collision — <em>Phys. Fluids</em> 2022</span></li>
+    <li><span class="ko">액적 충돌에 의한 유연 외팔보 변형 — <em>Int. J. Aeronaut. Space Sci.</em> 2023</span><span class="en">Flexible cantilever deflection by drop impact — <em>Int. J. Aeronaut. Space Sci.</em> 2023</span></li>
+   </ul></div>
+  <div class="vg" data-g="solid"></div>
+ </article>
+
+ <article class="chap" id="r-methods">
+  <div class="txt"><div><div class="num">Foundation</div><h2>Interface Tracking &amp; Moving Solids</h2>
+   <p><span class="ko">미세 영역에서는 표면장력 계산의 작은 오차가 가짜 유동으로 커집니다. 연결정보 없이 계면을 재구성하는 Level Contour Reconstruction Method에서 출발해, 가짜 유동을 기계 오차 수준까지 억제하고 자유 운동하는 고체와 변형 고체까지 다룹니다.</span><span class="en">At small scales, tiny surface-tension errors grow into spurious currents. Starting from the connectivity-free Level Contour Reconstruction Method, we suppress spurious currents to machine precision and couple freely moving and deformable solids.</span></p></div>
+   <ul>
+    <li>Level Contour Reconstruction — <em>J. Comput. Phys.</em> 2002, 2005</li>
+    <li>Local Front Reconstruction — <em>J. Comput. Phys.</em> 2011</li>
+    <li><span class="ko">Front tracking–level set 하이브리드 — <em>Int. J. Numer. Meth. Fluids</em> 2009</span><span class="en">Hybrid front tracking–level set — <em>Int. J. Numer. Meth. Fluids</em> 2009</span></li>
+    <li><span class="ko">변형 고체와 이상유동 FSI — <em>Int. J. Numer. Meth. Fluids</em> 2020</span><span class="en">Deformable solids in two-phase flow — <em>Int. J. Numer. Meth. Fluids</em> 2020</span></li>
+   </ul></div>
+  <div class="vg" data-g="methods"></div>
+ </article>
+
+ <article class="chap" id="r-splash">
+  <div class="txt"><div><div class="num">Collaboration · High We</div><h2>Splashes &amp; Turbulent Jets</h2>
+   <p><span class="ko">BLUE의 대규모 병렬 성능을 바탕으로 Imperial College London(O. K. Matar 교수 그룹)과 고 We 영역의 3차원 계면 분열을 함께 연구합니다.</span><span class="en">Building on BLUE's parallel performance, we study 3D interface breakup at high We with O. K. Matar's group at Imperial College London.</span></p></div>
+   <ul>
+    <li>The Crown: Rolling Splash — <em>Phys. Rev. Fluids</em> 2025</li>
+    <li><span class="ko">과도 난류 제트: 와류–계면–계면활성제 상호작용 — <em>J. Fluid Mech.</em> 955 표지 (2023)</span><span class="en">Transient turbulent jets: vortex–interface–surfactant interactions — <em>J. Fluid Mech.</em> 955 cover (2023)</span></li>
+    <li><span class="ko">계면활성제 얕은 풀 위 액적 충돌·스플래시 — <em>Int. J. Multiphase Flow</em> 2025</span><span class="en">Drop impact and splashing on surfactant-laden shallow pools — <em>Int. J. Multiphase Flow</em> 2025</span></li>
+   </ul></div>
+  <div class="vg" data-g="splash"></div>
+ </article>
+</div></section>
+
+<section class="band blue" id="blue"><div class="wrap solver">
+ <div>
+  <h2>BLUE Solver</h2>
+  <p class="lead"><span class="ko">Level Contour Reconstruction 기반의 병렬 Front Tracking 코드. 계면의 파열·합체, 동적 접촉선, 가용성 계면활성제, 이동 고체까지 하나의 프레임워크에서 직접수치해석합니다.</span><span class="en">A massively parallel front-tracking code built on the Level Contour Reconstruction Method: interface rupture and coalescence, dynamic contact lines, soluble surfactants and moving solids in one framework.</span></p>
+  <div class="stats">
+   <div><b>131,072</b><span>cores tested (MPI)</span></div>
+   <div><b>3D</b><span>front tracking</span></div>
+   <div><b>F2003</b><span>modern Fortran</span></div>
+  </div>
+  <div class="chips"><span>Dynamic contact lines</span><span>Soluble surfactant &amp; Marangoni</span><span>Surface viscosity</span><span>Phase change</span><span>Moving &amp; deformable solids</span><span>Non-Newtonian</span></div>
+  <p class="partners">S. Shin (Hongik) · J. Chergui, D. Juric (LISN-CNRS, France)</p>
+  <a class="btn" href="blue.html">Explore BLUE →</a>
+ </div>
+ <figure><img src="img/p-headbutt.webp" alt="Head-on turbulent jets computed with BLUE" loading="lazy"><figcaption>Headbutt turbulent jets — Imperial College London · LISN-CNRS · Hongik</figcaption></figure>
+</div></section>
+
+<script>
+{
+ const L=(ko,en)=>'<span class="ko">'+ko+'</span><span class="en">'+en+'</span>';
+ const vid=n=>'<video data-auto muted loop playsinline preload="none" poster="media/'+n+'.jpg" src="media/'+n+'.mp4"></video>';
+ const G={
+  contact:[['img:p-contact','기둥 배열 위 두 액적의 충돌과 젖음','Two drops impacting and wetting a pillar array'],['img:p-jump','초소수성 표면의 합체 유도 액적 도약','Coalescence-induced jumping on a superhydrophobic surface'],['img:p-coalesce','세 액적의 합체','Coalescence of three drops'],['c-pillar','기둥 배열 위 액적 (영상)','Drops on a pillar array (video)'],['c-jump-thermal','응축면에서의 액적 도약 (열전달 포함)','Drop jumping on a condensing surface, with heat transfer'],['c-cyl','초소수성 원기둥 위 액적 충돌','Drop impacting on a superhydrophobic cylinder']],
+  surf:[['img:p-surfactant','계면활성제 액막 위 액적 충돌 (JFM 961 표지)','Drop impact on a surfactant-laden film (JFM 961 cover)','wide'],['s-pinch','액체 다리의 분열','Breakup of a liquid bridge'],['img:p-shear','전단유동 속 계면활성제 액적의 분열','Breakup of a surfactant-laden drop in shear flow','wide'],['s-marangoni','마랑고니 효과에 의한 액적 이동','Marangoni-driven drop migration'],['img:p-film','낙하 액막: 깨끗한 계면 vs 계면활성제','Falling films: clean vs surfactant-laden','wide'],['s-bubble','자유수면으로 상승하는 반구 기포','Half bubble rising to a free surface']],
+  micro:[['m-cross-sim','교차 접합부 액적 생성 (계산)','Droplet generation at a cross junction (simulation)','wide'],['m-fold','확대 미세유로의 점성 접힘','Viscous folding in a diverging microchannel'],['m-cross-exp','같은 조건의 실험','The same conditions in experiment','wide fit'],['m-tcross','십자 접합부 액적 형성','Drop formation at a cross-shaped junction']],
+  faraday:[['img:p-medusa','Drop Medusa: 고주파 패러데이 파','Drop Medusa: high-frequency Faraday waves'],['img:p-sessile','진동 고착 액적의 조화파·아조화파','Harmonic and subharmonic waves on a vibrated sessile drop'],['f-sphere','구형 액적 위 패러데이 파','Faraday waves on a spherical drop']],
+  solid:[['img:p-sphere','구형 입자 위 액적 충돌','Drop impact on a spherical particle'],['d-wire','와이어 메시 위로 떨어지는 액적','Drop falling on a wire mesh'],['d-bar','유연한 판 위 액적 충돌','Drop impact on a flexible plate'],['c-center','기둥 위 액적 충돌','Drop impact on a pillar top'],['c-fins','네 개의 사각 핀 위로 떨어지는 두 액적','Two drops falling on four rectangular fins'],['img:p-porous','다공판 충돌에서 솟는 제트','Jets rising through a porous plate']],
+  methods:[['svg','움직이는 계면 위의 front 마커 (개념도)','Front markers on a moving interface (schematic)'],['d-multi','낙하하는 다물체 (구 + 패들)','Falling multi-body (sphere + paddle)'],['d-candy','액체 풀로 떨어지는 사탕','Candy falling into a liquid pool'],['d-boat','기울어진 액면 위로 떨어지는 보트 (STL 형상)','Boat falling onto a slanted liquid pool (STL geometry)'],['b-swarm','다수 기포의 합체와 분열','Coalescence and breakup in a bubble swarm'],['img:fsi','고정·이동 고체와 자유수면','Fixed and moving solids with a free surface','fit']],
+  splash:[['img:hero-rolling','The Crown: Rolling Splash','The Crown: Rolling Splash','wide'],['img:p-jets','Knocking jets','Knocking jets'],['x-photo','액적 스플래시 (사실적 렌더링)','Drop splash (photorealistic rendering)','wide'],['x-pulsed','맥동 제트','Pulsed jet']]
+ };
+ document.querySelectorAll('[data-g]').forEach(el=>{el.innerHTML=G[el.dataset.g].map(g=>{const m=g[0];let inner;
+  if(m==='svg')inner='<div class="ftw" data-ft></div>';
+  else if(m.startsWith('img:'))inner='<img src="img/'+m.slice(4)+'.webp" alt="" loading="lazy">';
+  else inner=vid(m);
+  return '<figure'+(g[3]?' class="'+g[3]+'"':'')+'>'+inner+'<figcaption>'+L(g[1],g[2])+'</figcaption></figure>'}).join('')});
+}
+</script>
+<script src="site.js"></script>
+</body>
+</html>

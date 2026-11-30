@@ -1,0 +1,922 @@
+[
+{
+"year": 2026,
+"authors": "D. Panda, S. Shin, A. M. Abdal, L. Kahouadji, J. Chergui, D. Juric, O. K. Matar",
+"title": "Direct numerical simulation of two-phase flows with surfactant-induced surface viscous effects",
+"journal": "J. Comput. Phys. 559, 114914",
+"doi": "10.1016/j.jcp.2026.114914",
+"tag": "Methods"
+},
+{
+"year": 2026,
+"authors": "T. Ha, I. Yoon, S. Shin",
+"title": "Numerical investigation of oil–water interfacial flow dynamics in porous media: effects of three-dimensional anisotropic pore geometry",
+"journal": "Phys. Fluids 38, 102110",
+"doi": "10.1063/5.0343363",
+"tag": "Wetting"
+},
+{
+"year": 2026,
+"authors": "A. M. Abdal, D. Panda, L. Kahouadji, M. Shams, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Numerical simulation of annular disc dynamics in homogeneous and density-stratified fluids at moderate Reynolds number",
+"journal": "Phys. Rev. Fluids 11, 114305",
+"doi": null,
+"tag": "Moving solids"
+},
+{
+"year": 2026,
+"authors": "M. Shams, D. Panda, A. M. Abdal, L. Kahouadji, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Self-similar pinch-off in surfactant-laden flows in a capillary tube",
+"journal": "J. Fluid Mech. 1035, A35",
+"doi": "10.1017/jfm.2026.11583",
+"tag": "Surfactants"
+},
+{
+"year": 2026,
+"authors": "P. Lee, M. Kim, S. Shin, S. W. Lee",
+"title": "Thermal behavior in micro-grinding of titanium alloy using air flow (AF)-assisted electrospray lubrication with nanofluid",
+"journal": "Int. J. Precis. Eng. Manuf.-Green Technol.",
+"doi": "10.1007/s40684-026-00875-9",
+"tag": "Other"
+},
+{
+"year": 2026,
+"authors": "A. Düll, A. Nies, A. Echeverría de Encio, L. Kahouadji, S. Shin, J. Chergui, D. Juric, O. Deutschmann, O. K. Matar",
+"title": "Three-dimensional effects on carbon capture in wavy falling films",
+"journal": "Int. J. Multiphase Flow 197, 105624",
+"doi": "10.1016/j.ijmultiphaseflow.2026.105624",
+"tag": "Films"
+},
+{
+"year": 2026,
+"authors": "A. M. Abdal, D. Panda, L. Kahouadji, M. Shams, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Three-dimensional numerical simulations of product changeover: miscible and immiscible displacements in circular tubes",
+"journal": "Int. J. Multiphase Flow 197, 105634",
+"doi": "10.1016/j.ijmultiphaseflow.2026.105634",
+"tag": "Films"
+},
+{
+"year": 2025,
+"authors": "M. A. Quetzeri-Santiago, C. R. Constante-Amores, T. C. Sykes, S. Shin, J. Chergui, D. Juric, J. R. Castrejón-Pita, A. A. Castrejón-Pita",
+"title": "Droplet impact and splashing on surfactant-laden shallow pools",
+"journal": "Int. J. Multiphase Flow 193, 105387",
+"doi": "10.1016/j.ijmultiphaseflow.2025.105387",
+"tag": "Surfactants"
+},
+{
+"year": 2025,
+"authors": "A. R. Pati, I. Yoon, Y. Ko, S. Shin, C. Lee",
+"title": "Effect of surface curvature on drop impact forces on curved superhydrophobic surfaces",
+"journal": "Int. J. Multiphase Flow 191, 105304",
+"doi": "10.1016/j.ijmultiphaseflow.2025.105304",
+"tag": "Wetting"
+},
+{
+"year": 2025,
+"authors": "D. Panda, L. Kahouadji, L. S. Tuckerman, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Marangoni-driven patterns, ridges, and hills in surfactant-covered parametric surface waves",
+"journal": "J. Fluid Mech. 1008, R4",
+"doi": "10.1017/jfm.2025.245",
+"tag": "Faraday"
+},
+{
+"year": 2025,
+"authors": "L. Kahouadji, M. Shams, D. Panda, A. M. Abdal, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "The Crown: Rolling Splash",
+"journal": "Phys. Rev. Fluids 10, 110511",
+"doi": "10.1103/t2zw-4577",
+"tag": "Splashes & Jets"
+},
+{
+"year": 2025,
+"authors": "T. Ha, I. Yoon, S. Shin",
+"title": "Two-dimensional numerical investigation of oil–water interfacial flows: local penetration dynamics in inhomogeneous cylindrical array",
+"journal": "Phys. Fluids 37, 102221",
+"doi": "10.1063/5.0292345",
+"tag": "Wetting"
+},
+{
+"year": 2024,
+"authors": "C. Bae, Y. Ko, S. Shin, C. Lee",
+"title": "A bouncing and rotating drop after oblique impact on lubricant-impregnated surface",
+"journal": "Phys. Fluids 36, 122015",
+"doi": "10.1063/5.0239361",
+"tag": "Wetting"
+},
+{
+"year": 2024,
+"authors": "D. Panda, L. Kahouadji, A. M. Abdal, L. S. Tuckerman, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Drop Medusa: direct numerical simulations of high-frequency Faraday waves on spherical drops",
+"journal": "Phys. Rev. Fluids 9, 110514",
+"doi": "10.1103/physrevfluids.9.110514",
+"tag": "Faraday"
+},
+{
+"year": 2024,
+"authors": "P. Pico, L. Kahouadji, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Drop encapsulation and bubble bursting in surfactant-laden flows in capillary channels",
+"journal": "Phys. Rev. Fluids 9, 034001",
+"doi": "10.1103/physrevfluids.9.034001",
+"tag": "Microfluidics"
+},
+{
+"year": 2024,
+"authors": "F. Liang, J. P. Valdes, S. Cheng, L. Kahouadji, S. Shin, J. Chergui, D. Juric, R. Arcucci, O. K. Matar",
+"title": "Liquid–liquid dispersion performance prediction and uncertainty quantification using recurrent neural networks",
+"journal": "Ind. Eng. Chem. Res. 63, 7853–7875",
+"doi": "10.1021/acs.iecr.4c00014",
+"tag": "Mixing"
+},
+{
+"year": 2024,
+"authors": "G. Choi, S. Kim, S. Shin",
+"title": "Neural network-based regression for effective parametric study of micro-pin fin heat sinks",
+"journal": "Phys. Fluids 36, 083617",
+"doi": "10.1063/5.0217742",
+"tag": "Other"
+},
+{
+"year": 2024,
+"authors": "I. Yoon, S. Shin, D. Juric, J. Chergui",
+"title": "Numerical investigation of spreading time in droplet impact with a large spherical surface: from physical analysis to data-driven prediction model",
+"journal": "Theor. Comput. Fluid Dyn. 38, 225–250",
+"doi": "10.1007/s00162-024-00698-x",
+"tag": "Drop–Solid"
+},
+{
+"year": 2024,
+"authors": "A. M. Abdal, L. Kahouadji, S. Shin, J. Chergui, D. Juric, C.-C. P. Caulfield, O. K. Matar",
+"title": "On the interaction between a rising bubble and a settling particle",
+"journal": "J. Fluid Mech. 999, A18",
+"doi": "10.1017/jfm.2024.686",
+"tag": "Moving solids"
+},
+{
+"year": 2024,
+"authors": "A. M. Abdal, L. Kahouadji, S. Shin, J. Chergui, D. Juric, C.-C. P. Caulfield, O. K. Matar",
+"title": "Pairwise interaction of in-line spheroids settling in a linearly stratified fluid",
+"journal": "Acta Mech.",
+"doi": "10.1007/s00707-024-04125-4",
+"tag": "Moving solids"
+},
+{
+"year": 2024,
+"authors": "P. Pico, L. Kahouadji, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Surfactant-laden bubble bursting: dynamics of capillary waves and Worthington jet at large Bond number",
+"journal": "Phys. Rev. Fluids 9, 083606",
+"doi": "10.1103/physrevfluids.9.083606",
+"tag": "Surfactants"
+},
+{
+"year": 2023,
+"authors": "D. Panda, L. Kahouadji, L. S. Tuckerman, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Axisymmetric and azimuthal waves on a vibrated sessile drop",
+"journal": "Phys. Rev. Fluids 8, 110510",
+"doi": "10.1103/physrevfluids.8.110510",
+"tag": "Faraday"
+},
+{
+"year": 2023,
+"authors": "C. H. Kim, I. Yoon, G. H. Choi, S. Shin",
+"title": "Deflection analysis of flexible cantilever beam with a drop impact",
+"journal": "Int. J. Aeronaut. Space Sci.",
+"doi": "10.1007/s42405-023-00584-6",
+"tag": "Drop–Solid"
+},
+{
+"year": 2023,
+"authors": "J. P. Valdes, L. Kahouadji, F. Liang, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Direct numerical simulations of liquid–liquid dispersions in a SMX mixer under different inlet conditions",
+"journal": "Chem. Eng. J. 462, 142248",
+"doi": "10.1016/j.cej.2023.142248",
+"tag": "Mixing"
+},
+{
+"year": 2023,
+"authors": "C. R. Constante-Amores, T. Abadie, L. Kahouadji, S. Shin, J. Chergui, D. Juric, A. A. Castrejón-Pita, O. K. Matar",
+"title": "Direct numerical simulations of transient turbulent jets: vortex–interface–surfactant interactions",
+"journal": "J. Fluid Mech. 955, A42 (cover)",
+"doi": "10.1017/jfm.2022.1056",
+"tag": "Splashes & Jets"
+},
+{
+"year": 2023,
+"authors": "M. Kalli, P. Pico, L. Chagot, L. Kahouadji, S. Shin, J. Chergui, D. Juric, O. K. Matar, P. Angeli",
+"title": "Effect of surfactants on drop formation in a microfluidic channel: a combined experimental and CFD approach",
+"journal": "J. Fluid Mech. 961, A15",
+"doi": "10.1017/jfm.2023.213",
+"tag": "Microfluidics"
+},
+{
+"year": 2023,
+"authors": "I. Yoon, J. Chergui, D. Juric, S. Shin",
+"title": "Energetics of spreading droplets and role of capillary waves at low Weber numbers below 10",
+"journal": "Phys. Fluids 35, 022104",
+"doi": "10.1063/5.0138378",
+"tag": "Wetting"
+},
+{
+"year": 2023,
+"authors": "I. Yoon, J. Chergui, D. Juric, S. Shin",
+"title": "Hybridization of front tracking and level set for multiphase flow simulation: a machine learning approach",
+"journal": "J. Mech. Sci. Technol. 37, 4749–4755",
+"doi": "10.1007/s12206-023-0829-3",
+"tag": "Methods"
+},
+{
+"year": 2023,
+"authors": "C. R. Constante-Amores, L. Kahouadji, S. Shin, J. Chergui, D. Juric, J. R. Castrejón-Pita, O. K. Matar, A. A. Castrejón-Pita",
+"title": "Impact of droplets onto surfactant-laden thin liquid films",
+"journal": "J. Fluid Mech. 961, A8 (cover)",
+"doi": "10.1017/jfm.2023.224",
+"tag": "Surfactants"
+},
+{
+"year": 2023,
+"authors": "G. Choi, S. Kim, S. Shin",
+"title": "Neural network-based regression for heat transfer and fluid flow over in-line cylinder arrays with random pitch distances at low Reynolds number",
+"journal": "Eng. Appl. Comput. Fluid Mech. 17, 2288235",
+"doi": "10.1080/19942060.2023.2288235",
+"tag": "Other"
+},
+{
+"year": 2023,
+"authors": "F. Liang, L. Kahouadji, J. P. Valdes, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Numerical simulation of surfactant-laden emulsion formation in an un-baffled stirred vessel",
+"journal": "Chem. Eng. J. 472, 144807",
+"doi": "10.1016/j.cej.2023.144807",
+"tag": "Mixing"
+},
+{
+"year": 2023,
+"authors": "C. Lee, G. Choi, S. Y. Lee, S. J. Kim, S. Shin",
+"title": "Numerical simulation of the oil peeling mechanism on a hydrophilic plate dipping underwater",
+"journal": "Phys. Fluids 35, 102108",
+"doi": "10.1063/5.0170736",
+"tag": "Wetting"
+},
+{
+"year": 2023,
+"authors": "J. P. Valdes, L. Kahouadji, F. Liang, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "On the dispersion dynamics of liquid–liquid surfactant-laden flows in a SMX static mixer",
+"journal": "Chem. Eng. J. 475, 146058",
+"doi": "10.1016/j.cej.2023.146058",
+"tag": "Mixing"
+},
+{
+"year": 2023,
+"authors": "C. R. Constante-Amores, L. Kahouadji, J. G. Williams, D. E. Moulton, B. W. Turney, S. Shin, J. Chergui, D. Juric, S. L. Waters",
+"title": "Role of kidney stones in renal pelvis flow",
+"journal": "J. Biomech. Eng. 145, 051007",
+"doi": "10.1115/1.4056461",
+"tag": "Other"
+},
+{
+"year": 2022,
+"authors": "L. Kahouadji, I. T. Adebayo, A. Batchvarov, Z. Jenkins, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "A numerical investigation of three-dimensional falling liquid films",
+"journal": "Environ. Fluid Mech. 22, 367–382",
+"doi": "10.1007/s10652-022-09849-2",
+"tag": "Films"
+},
+{
+"year": 2022,
+"authors": "I. Yoon, J. Chergui, D. Juric, S. Shin",
+"title": "Adaptive mesh axi-symmetric simulation of droplet impact with a spherical particle in mid-air",
+"journal": "Int. J. Multiphase Flow 155, 104193",
+"doi": "10.1016/j.ijmultiphaseflow.2022.104193",
+"tag": "Drop–Solid"
+},
+{
+"year": 2022,
+"authors": "P. Dhasaiyan, T. Ghosh, H. Lee, Y. Lee, I. Hwang, R. D. Mukhopadhyay, K. M. Park, S. Shin, I. S. Kang, K. Kim",
+"title": "Cascade reaction networks within audible sound induced transient domains in a solution",
+"journal": "Nat. Commun. 13, 2372",
+"doi": "10.1038/s41467-022-30124-x",
+"tag": "Faraday"
+},
+{
+"year": 2022,
+"authors": "I. Yoon, J. Chergui, D. Juric, S. Shin",
+"title": "Maximal spreading of droplet–particle collision covering a low Weber number regime and data-driven prediction model",
+"journal": "Phys. Fluids 34, 102109",
+"doi": "10.1063/5.0117839",
+"tag": "Drop–Solid"
+},
+{
+"year": 2022,
+"authors": "D. K. Kim, G. Choi, T. Ko, S. Shin, S. J. Kim",
+"title": "Numerical investigation of oil–water separation filter on a mesh-type filter",
+"journal": "Acta Mech. 233, 1041–1059",
+"doi": "10.1007/s00707-022-03155-0",
+"tag": "Wetting"
+},
+{
+"year": 2022,
+"authors": "F. Liang, L. Kahouadji, J. P. Valdes, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Numerical study of oil–water emulsion formation in stirred vessels: effect of impeller speed",
+"journal": "Flow 2, E34",
+"doi": "10.1017/flo.2022.27",
+"tag": "Mixing"
+},
+{
+"year": 2022,
+"authors": "I. Yoon, C. Ha, C. Lee, S. Shin",
+"title": "Promoting rebound from droplet impact on a spherical particle: experimental and numerical study",
+"journal": "Phys. Fluids 34, 103302",
+"doi": "10.1063/5.0111074",
+"tag": "Drop–Solid"
+},
+{
+"year": 2022,
+"authors": "C. R. Constante-Amores, J. Chergui, S. Shin, D. Juric, J. R. Castrejón-Pita, A. A. Castrejón-Pita",
+"title": "Role of surfactant-induced Marangoni stresses in retracting liquid sheets",
+"journal": "J. Fluid Mech. 949, A32",
+"doi": "10.1017/jfm.2022.768",
+"tag": "Surfactants"
+},
+{
+"year": 2022,
+"authors": "L. Kahouadji, A. Batchvarov, C. R. Constante-Amores, S. Shin, J. Chergui, D. Juric, R. V. Craster, O. K. Matar",
+"title": "The transition to aeration in two-phase mixing in stirred vessels",
+"journal": "Flow 2, E30",
+"doi": "10.1017/flo.2022.24",
+"tag": "Mixing"
+},
+{
+"year": 2021,
+"authors": "I. Yoon, S. Shin",
+"title": "Computational study on dynamic behavior during droplet–particle interaction",
+"journal": "Chem. Eng. Sci. 241, 116656",
+"doi": "10.1016/j.ces.2021.116656",
+"tag": "Drop–Solid"
+},
+{
+"year": 2021,
+"authors": "I. Yoon, S. Shin",
+"title": "Direct numerical simulation of droplet collision with stationary spherical particle: a comparison map of outcomes",
+"journal": "Int. J. Multiphase Flow 135, 103503",
+"doi": "10.1016/j.ijmultiphaseflow.2020.103503",
+"tag": "Drop–Solid"
+},
+{
+"year": 2021,
+"authors": "C. R. Constante-Amores, L. Kahouadji, A. Batchvarov, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Direct numerical simulations of transient turbulent jets: vortex–interface interactions",
+"journal": "J. Fluid Mech. 922, A6",
+"doi": "10.1017/jfm.2021.519",
+"tag": "Splashes & Jets"
+},
+{
+"year": 2021,
+"authors": "C. R. Constante-Amores, L. Kahouadji, A. Batchvarov, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Dynamics of a surfactant-laden bubble bursting through an interface",
+"journal": "J. Fluid Mech. 911, A57",
+"doi": "10.1017/jfm.2020.1099",
+"tag": "Surfactants"
+},
+{
+"year": 2021,
+"authors": "I. Yoon, S. Shin",
+"title": "Maximal spreading diameter of droplet during collision on particle: effects of liquid viscosity and surface curvature",
+"journal": "Phys. Fluids 33, 083310",
+"doi": "10.1063/5.0058816",
+"tag": "Drop–Solid"
+},
+{
+"year": 2021,
+"authors": "C. R. Constante-Amores, A. Batchvarov, L. Kahouadji, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Role of Marangoni stresses in drop–interface coalescence",
+"journal": "J. Fluid Mech. 925, A15",
+"doi": "10.1017/jfm.2021.682",
+"tag": "Surfactants"
+},
+{
+"year": 2021,
+"authors": "A. Batchvarov, L. Kahouadji, C. R. Constante-Amores, G. F. N. Gonçalves, J. Chergui, D. Juric, S. Shin, O. K. Matar",
+"title": "Three-dimensional dynamics of falling films in the presence of insoluble surfactants",
+"journal": "J. Fluid Mech. 906, A16",
+"doi": "10.1017/jfm.2020.796",
+"tag": "Surfactants"
+},
+{
+"year": 2020,
+"authors": "J. Han, W. Kim, D. W. Lee, S. Shin, Y. Nam, C. Lee",
+"title": "Contact time on curved superhydrophobic surfaces",
+"journal": "Phys. Rev. E 101, 043108",
+"doi": "10.1103/physreve.101.043108",
+"tag": "Wetting"
+},
+{
+"year": 2020,
+"authors": "C. R. Constante-Amores, L. Kahouadji, A. Batchvarov, O. K. Matar, S. Shin, J. Chergui, D. Juric",
+"title": "Dynamics of retracting surfactant-laden ligaments at intermediate Ohnesorge number",
+"journal": "Phys. Rev. Fluids 5, 084007",
+"doi": "10.1103/physrevfluids.5.084007",
+"tag": "Surfactants"
+},
+{
+"year": 2020,
+"authors": "A. Batchvarov, L. Kahouadji, M. Magnini, C. R. Constante-Amores, S. Shin, J. Chergui, D. Juric, R. V. Craster, O. K. Matar",
+"title": "Effect of surfactant on elongated bubbles in capillary tubes at high Reynolds number",
+"journal": "Phys. Rev. Fluids 5, 093605",
+"doi": "10.1103/physrevfluids.5.093605",
+"tag": "Surfactants"
+},
+{
+"year": 2020,
+"authors": "S. Shin, J. Chergui, D. Juric",
+"title": "Interaction of a deformable solid with two-phase flows: an Eulerian-based numerical model for fluid–structure interaction using level contour reconstruction method",
+"journal": "Int. J. Numer. Meth. Fluids 92, 1478–1505",
+"doi": "10.1002/fld.4836",
+"tag": "Methods"
+},
+{
+"year": 2020,
+"authors": "C. R. Constante-Amores, L. Kahouadji, A. Batchvarov, S. Shin, J. Chergui, D. Juric, O. K. Matar",
+"title": "Rico and the jets: direct numerical simulations of turbulent liquid jets",
+"journal": "Phys. Rev. Fluids 5, 110501",
+"doi": "10.1103/physrevfluids.5.110501",
+"tag": "Splashes & Jets"
+},
+{
+"year": 2020,
+"authors": "Y. Lee, S. Shin, G. Choi, H. Jeon, Y. Kim, H. Kim",
+"title": "Symmetry breaking of Worthington jets by gradients in liquid pool depth",
+"journal": "Phys. Fluids 32, 112104",
+"doi": "10.1063/5.0028067",
+"tag": "Splashes & Jets"
+},
+{
+"year": 2019,
+"authors": "A. E. Adou, L. S. Tuckerman, S. Shin, J. Chergui, D. Juric",
+"title": "Faraday instability on a sphere: numerical simulation",
+"journal": "J. Fluid Mech. 870, 433–459",
+"doi": "10.1017/jfm.2019.252",
+"tag": "Faraday"
+},
+{
+"year": 2019,
+"authors": "G. Choi, S. Shin",
+"title": "Numerical investigation of freely moving particle–droplet interaction with initial contact",
+"journal": "JMST Adv. 1, 57–63",
+"doi": "10.1007/s42791-019-0003-3",
+"tag": "Drop–Solid"
+},
+{
+"year": 2018,
+"authors": "S. Shin, J. Chergui, D. Juric, L. Kahouadji, O. K. Matar, R. V. Craster",
+"title": "A hybrid interface tracking–level set technique for multiphase flow with soluble surfactant",
+"journal": "J. Comput. Phys. 359, 409–435",
+"doi": "10.1016/j.jcp.2018.01.010",
+"tag": "Methods"
+},
+{
+"year": 2018,
+"authors": "S. Shin, J. Chergui, D. Juric",
+"title": "Direct simulation of multiphase flows with modeling of dynamic interface contact",
+"journal": "Theor. Comput. Fluid Dyn. 32, 655–687",
+"doi": "10.1007/s00162-018-0470-4",
+"tag": "Methods"
+},
+{
+"year": 2018,
+"authors": "J. Choi, B. Choi, S. Heo, Y. Oh, S. Shin",
+"title": "Numerical modeling of the thermal deformation during stamping process of an automotive body part",
+"journal": "Appl. Therm. Eng. 128, 159–172",
+"doi": "10.1016/j.applthermaleng.2017.09.001",
+"tag": "Manufacturing"
+},
+{
+"year": 2018,
+"authors": "T. Lee, S. Shin, S. I. Abdel-Khalik",
+"title": "Parametric investigation on particulate flow in interconnected porous media for central particle-heating receiver",
+"journal": "J. Mech. Sci. Technol. 32, 1–6",
+"doi": "10.1007/s12206-018-0221-x",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2018,
+"authors": "B. Choi, J. Choi, S. Heo, S. Shin",
+"title": "Parametric research on the effect from controlling variables on thermal deformation during stamping process in automotive body part",
+"journal": "Appl. Therm. Eng. 140, 373–385",
+"doi": "10.1016/j.applthermaleng.2018.05.056",
+"tag": "Manufacturing"
+},
+{
+"year": 2018,
+"authors": "L. Kahouadji, E. Nowak, N. Kovalchuk, J. Chergui, D. Juric, S. Shin, M. J. H. Simmons, R. V. Craster, O. K. Matar",
+"title": "Simulation of immiscible liquid–liquid flows in complex microchannel geometries using a front-tracking scheme",
+"journal": "Microfluid. Nanofluid. 22, 126",
+"doi": "10.1007/s10404-018-2149-y",
+"tag": "Microfluidics"
+},
+{
+"year": 2017,
+"authors": "S. Shin, J. Chergui, D. Juric",
+"title": "A solver for massively parallel direct numerical simulation of three-dimensional multiphase flows",
+"journal": "J. Mech. Sci. Technol. 31, 1739–1751",
+"doi": "10.1007/s12206-017-0322-y",
+"tag": "Methods"
+},
+{
+"year": 2017,
+"authors": "D. Seo, S. Oh, S. Shin, Y. Nam",
+"title": "Dynamic heat transfer analysis of condensed droplets growing and coalescing on water repellent surfaces",
+"journal": "Int. J. Heat Mass Transf. 114, 934–943",
+"doi": "10.1016/j.ijheatmasstransfer.2017.06.129",
+"tag": "Wetting"
+},
+{
+"year": 2016,
+"authors": "S. Bae, B. Choi, H. Chung, S. Shin, H. Song, J. H. Seo",
+"title": "Characterizing microscale aluminum composite layer properties on silicon solar cells with hybrid 3D scanning force measurements",
+"journal": "Sci. Rep. 6, 22752",
+"doi": "10.1038/srep22752",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2016,
+"authors": "N. Périnet, C. Falcon, J. Chergui, D. Juric, S. Shin",
+"title": "Hysteretic Faraday waves",
+"journal": "Phys. Rev. E 93, 063114",
+"doi": "10.1103/physreve.93.063114",
+"tag": "Faraday"
+},
+{
+"year": 2016,
+"authors": "I. Yoon, S. Shin",
+"title": "Numerical investigation of interaction between rising bubbles in a viscous liquid",
+"journal": "J. Mech. Sci. Technol. 30, 3165–3172",
+"doi": "10.1007/s12206-016-0627-2",
+"tag": "Bubbles"
+},
+{
+"year": 2016,
+"authors": "S. Shin, B. Choi",
+"title": "Numerical simulation of a rising bubble with phase change",
+"journal": "Appl. Therm. Eng. 100, 256–266",
+"doi": "10.1016/j.applthermaleng.2016.02.025",
+"tag": "Bubbles"
+},
+{
+"year": 2016,
+"authors": "X. Bingrui, J. Chergui, S. Shin, D. Juric",
+"title": "Three dimensional simulations of viscous folding in diverging microchannels",
+"journal": "Microfluid. Nanofluid. 20, 140",
+"doi": "10.1007/s10404-016-1803-5",
+"tag": "Microfluidics"
+},
+{
+"year": 2015,
+"authors": "P. Lee, S. W. Lee, S. Lim, S. H. Lee, H. Ko, S. Shin",
+"title": "A study on thermal characteristics of micro-scale grinding process using nanofluid minimum quantity lubrication (MQL)",
+"journal": "Int. J. Precis. Eng. Manuf. 16, 1899–1909",
+"doi": "10.1007/s12541-015-0247-2",
+"tag": "Manufacturing"
+},
+{
+"year": 2015,
+"authors": "Y. Nam, D. Seo, C. Lee, S. Shin",
+"title": "Droplet coalescence on water repellant surfaces",
+"journal": "Soft Matter 11, 154–160",
+"doi": "10.1039/c4sm01647e",
+"tag": "Wetting"
+},
+{
+"year": 2015,
+"authors": "S. Lim, S. Park, H. Chung, M. Kim, Y. Baik, S. Shin",
+"title": "Dynamic modeling of building heat network system using Simulink",
+"journal": "Appl. Therm. Eng. 84, 375–389",
+"doi": "10.1016/j.applthermaleng.2015.03.068",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2015,
+"authors": "P. Yoon, H. Chung, H. Song, J. H. Seo, S. Shin",
+"title": "Investigation of the controlling parameters on the bowing phenomenon in ultra-thin crystalline silicon solar cells",
+"journal": "Appl. Therm. Eng. 90, 559–570",
+"doi": "10.1016/j.applthermaleng.2015.07.034",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2015,
+"authors": "T. Lee, S. Lim, S. Shin, D. Sadowski, S. I. Abdel-Khalik, S. M. Jeter, H. A. Al-Ansary",
+"title": "Numerical simulation of particulate flow in interconnected porous media",
+"journal": "Sol. Energy 113, 14–24",
+"doi": "10.1016/j.solener.2014.12.017",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2015,
+"authors": "L. Kahouadji, N. Périnet, L. S. Tuckerman, S. Shin, J. Chergui, D. Juric",
+"title": "Numerical simulation of super-square patterns in Faraday waves",
+"journal": "J. Fluid Mech. 772, R2",
+"doi": null,
+"tag": "Faraday"
+},
+{
+"year": 2015,
+"authors": "C. Lee, Y. Nam, H. Lastakowski, J. I. Hur, S. Shin, A. Biance, C. Pirat, C.-J. Kim, C. Ybert",
+"title": "Two types of Cassie-to-Wenzel wetting transitions on superhydrophobic surfaces during drop impact",
+"journal": "Soft Matter 11, 4592–4599",
+"doi": "10.1039/c5sm00825e",
+"tag": "Wetting"
+},
+{
+"year": 2014,
+"authors": "S. Lim, Y. Kang, H. Lee, S. Shin",
+"title": "Design optimization of a tubular solar receiver with a porous medium",
+"journal": "Appl. Therm. Eng. 62, 566–572",
+"doi": "10.1016/j.applthermaleng.2013.10.025",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2014,
+"authors": "S. Shin, H. Chung, M. Kim",
+"title": "Exergy performance analysis of the conceptual thermal energy network system with heat pump",
+"journal": "J. Mech. Sci. Technol. 28, 3325–3333",
+"doi": "10.1007/s12206-014-0743-9",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2014,
+"authors": "B. Jang, S. Shin, J. Lee, J. Kim",
+"title": "Numerical and experimental evaluations of new direct growth process of polycrystalline silicon wafer from liquid silicon",
+"journal": "J. Cryst. Growth 394, 145–152",
+"doi": "10.1016/j.jcrysgro.2014.02.006",
+"tag": "Solidification"
+},
+{
+"year": 2014,
+"authors": "P. Yoon, T. Baek, H. Song, H. Chung, S. Shin",
+"title": "Numerical simulation of bowing phenomenon in ultra-thin crystalline silicon solar cells",
+"journal": "Sol. Energy 105, 705–714",
+"doi": "10.1016/j.solener.2014.04.027",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2013,
+"authors": "C. Lee, W. Yoon, S. Shin, J. Le, H. Song",
+"title": "Analysis of solid–liquid interface behavior during continuous strip-casting process using sharp-interface technique",
+"journal": "Int. J. Photoenergy 171936",
+"doi": "10.1155/2013/171936",
+"tag": "Solidification"
+},
+{
+"year": 2013,
+"authors": "Y. Nam, H. Kim, S. Shin",
+"title": "Energy and hydrodynamic analyses of coalescence-induced jumping droplets",
+"journal": "Appl. Phys. Lett. 103, 161601",
+"doi": "10.1063/1.4825273",
+"tag": "Wetting"
+},
+{
+"year": 2013,
+"authors": "H. B. Jang, J. Choi, I. Yoon, S. Lim, S. Shin, N. Chang, S. W. Chung",
+"title": "Exploiting application/system-dependent ambient temperature for accurate architectural simulation",
+"journal": "IEEE Trans. Comput. 62, 705–715",
+"doi": "10.1109/tc.2012.24",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2013,
+"authors": "H. Chung, S. Shin",
+"title": "Heat transfer enhancement in high aspect ratio channel with system optimization",
+"journal": "Numer. Heat Transf. A 63, 604–622",
+"doi": "10.1080/10407782.2012.750996",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2013,
+"authors": "E. Chang, S. Shin, H. Chung",
+"title": "Identification of controlling parameters on thermal deformation of mobile device by injection molding process",
+"journal": "J. Manuf. Sci. Eng. 135, 011008",
+"doi": "10.1115/1.4023284",
+"tag": "Manufacturing"
+},
+{
+"year": 2013,
+"authors": "C. Lee, W. Yoon, S. Shin, J. Le, B. Jang, J. Kim",
+"title": "Numerical simulation of solid liquid interface behavior during continuous strip casting process",
+"journal": "J. Nanosci. Nanotechnol. 13, 3346–3349",
+"doi": "10.1166/jnn.2013.7313",
+"tag": "Solidification"
+},
+{
+"year": 2013,
+"authors": "D. Lee, J. Ahn, S. Shin",
+"title": "Uneven longitudinal pitch effect on tube bank heat transfer in cross flow",
+"journal": "Appl. Therm. Eng. 51, 937–947",
+"doi": "10.1016/j.applthermaleng.2012.10.031",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2012,
+"authors": "J. Lee, J. Hwang, S. W. Lee, S. Park, S. Shin, H. Chung",
+"title": "Application of nano-pulsed Nd:YAG laser to crystallization of amorphous Si thin films for next generation flat-panel display",
+"journal": "Int. J. Precis. Eng. Manuf. 13, 587–591",
+"doi": "10.1007/s12541-012-0075-6",
+"tag": "Manufacturing"
+},
+{
+"year": 2012,
+"authors": "S. Shin",
+"title": "Direct numerical simulation of rising bubble interaction with free surface using level contour reconstruction method",
+"journal": "J. Mech. Sci. Technol. 26, 3141–3148",
+"doi": "10.1007/s12206-012-0819-3",
+"tag": "Bubbles"
+},
+{
+"year": 2012,
+"authors": "H. B. Jang, I. Yoon, C. H. Kim, S. Shin, S. W. Chung",
+"title": "Quantifying architectural impact of liquid cooling for 3D multi-core processors",
+"journal": "J. Semicond. Technol. Sci. 12, 297–312",
+"doi": "10.5573/jsts.2012.12.3.297",
+"tag": "Energy & Thermal"
+},
+{
+"year": 2011,
+"authors": "J. Lee, S. Shin, H. Chung",
+"title": "Numerical prediction of product deformation and identification of major controlling factors during IML process including thermal impact",
+"journal": "Numer. Heat Transf. A 60, 485–498",
+"doi": "10.1080/10407782.2011.609083",
+"tag": "Manufacturing"
+},
+{
+"year": 2011,
+"authors": "S. Shin, I. Yoon, D. Juric",
+"title": "The Local Front Reconstruction Method for direct simulation of two- and three-dimensional multiphase flows",
+"journal": "J. Comput. Phys. 230, 6605–6646",
+"doi": "10.1016/j.jcp.2011.04.040",
+"tag": "Methods"
+},
+{
+"year": 2009,
+"authors": "S. Shin, D. Juric",
+"title": "A hybrid interface method for three-dimensional multiphase flows based on front tracking and level set techniques",
+"journal": "Int. J. Numer. Meth. Fluids 60, 753–778",
+"doi": "10.1002/fld.1912",
+"tag": "Methods"
+},
+{
+"year": 2009,
+"authors": "S. Shin",
+"title": "Direct numerical simulation of multiphase flow for arbitrary geometry using level contour reconstruction method",
+"journal": "J. Mech. Sci. Technol. 23, 1795–1800",
+"doi": "10.1007/s12206-009-0605-z",
+"tag": "Methods"
+},
+{
+"year": 2009,
+"authors": "S. Shin, H. Chung",
+"title": "Modeling of melting, evaporating, and resolidifying procedure in laser-induced metal processing",
+"journal": "J. Manuf. Sci. Eng. 131, 024501",
+"doi": "10.1115/1.3063654",
+"tag": "Solidification"
+},
+{
+"year": 2009,
+"authors": "S. Shin, D. Juric",
+"title": "Simulation of droplet impact on a solid surface using the level contour reconstruction method",
+"journal": "J. Mech. Sci. Technol. 23, 2434–2443",
+"doi": "10.1007/s12206-009-0621-z",
+"tag": "Wetting"
+},
+{
+"year": 2008,
+"authors": "V. Novak, D. L. Sadowski, K. G. Schoonover, S. Shin, S. I. Abdel-Khalik, S. M. Ghiaasiaan",
+"title": "Heat transfer in two-component internal mist cooling. Part II: Mechanistic modeling",
+"journal": "Nucl. Eng. Des. 238, 2351–2358",
+"doi": "10.1016/j.nucengdes.2008.03.009",
+"tag": "Fusion"
+},
+{
+"year": 2008,
+"authors": "S. I. Abdel-Khalik, L. Crosatti, D. L. Sadowski, S. Shin, J. B. Weathers, M. Yoda",
+"title": "Thermal-hydraulic studies in support of the ARIES-CS T-tube divertor design",
+"journal": "Fusion Sci. Technol. 54, 864–877",
+"doi": "10.13182/fst08-a1907",
+"tag": "Fusion"
+},
+{
+"year": 2007,
+"authors": "S. Shin",
+"title": "Computation of the curvature field in numerical simulation of multiphase flow",
+"journal": "J. Comput. Phys. 222, 872–878",
+"doi": "10.1016/j.jcp.2006.08.009",
+"tag": "Methods"
+},
+{
+"year": 2007,
+"authors": "T. Ihli, A. R. Raffray, S. I. Abdel-Khalik, S. Shin",
+"title": "Design and performance study of the helium-cooled T-tube divertor concept",
+"journal": "Fusion Eng. Des. 82, 237–324",
+"doi": "10.1016/j.fusengdes.2006.11.004",
+"tag": "Fusion"
+},
+{
+"year": 2007,
+"authors": "S. Shin, D. Juric",
+"title": "High order level contour reconstruction method",
+"journal": "J. Mech. Sci. Technol. 21, 311–326",
+"doi": "10.1007/bf02916292",
+"tag": "Methods"
+},
+{
+"year": 2007,
+"authors": "T. Koehler, M. Yoda, S. I. Abdel-Khalik, D. L. Sadowski, S. Shin",
+"title": "Investigation of thin liquid layer rupture for liquid-protected divertors",
+"journal": "Fusion Sci. Technol. 52, 526–530",
+"doi": "10.13182/fst07-a1542",
+"tag": "Fusion"
+},
+{
+"year": 2007,
+"authors": "S. Shin, S. I. Abdel-Khalik",
+"title": "Numerical modeling of evaporating thin liquid film instability on a heated cylindrical rod with parallel and cross vapor flow",
+"journal": "Nucl. Sci. Eng. 156, 24–39",
+"doi": "10.13182/nse07-a2682",
+"tag": "Films"
+},
+{
+"year": 2006,
+"authors": "F. F. Abdelall, S. I. Abdel-Khalik, D. L. Sadowski, S. Shin, M. Yoda",
+"title": "On the Rayleigh–Taylor instability for confined liquid films with injection through the bounding surfaces",
+"journal": "Int. J. Heat Mass Transf. 49, 1529–1546",
+"doi": "10.1016/j.ijheatmasstransfer.2005.07.055",
+"tag": "Films"
+},
+{
+"year": 2005,
+"authors": "S. Shin, S. I. Abdel-Khalik, V. Daru, D. Juric",
+"title": "Accurate representation of surface tension using level contour reconstruction method",
+"journal": "J. Comput. Phys. 203, 493–516",
+"doi": "10.1016/j.jcp.2004.09.003",
+"tag": "Methods"
+},
+{
+"year": 2005,
+"authors": "S. Shin, S. I. Abdel-Khalik, M. Yoda, ARIES Team",
+"title": "Design constraint for liquid-protected divertors",
+"journal": "Fusion Sci. Technol. 47, 708–712",
+"doi": "10.13182/fst05-a768",
+"tag": "Fusion"
+},
+{
+"year": 2005,
+"authors": "S. Shin, S. I. Abdel-Khalik, D. Juric",
+"title": "Direct three-dimensional numerical simulation of nucleate boiling using level contour reconstruction method",
+"journal": "Int. J. Multiphase Flow 31, 1231–1242",
+"doi": "10.1016/j.ijmultiphaseflow.2005.06.005",
+"tag": "Bubbles"
+},
+{
+"year": 2005,
+"authors": "V. Novak, D. Sadowski, S. Shin, S. I. Abdel-Khalik",
+"title": "Experimental and numerical investigation of mist cooling for the Electra Hibachi",
+"journal": "Fusion Sci. Technol. 47, 610–615",
+"doi": "10.13182/fst05-a753",
+"tag": "Fusion"
+},
+{
+"year": 2003,
+"authors": "S. Shin, S. I. Abdel-Khalik, D. Juric, M. Yoda, ARIES Team",
+"title": "Effects of surface evaporation and condensation on the dynamics of thin liquid films for the porous wetted wall protection scheme in IFE reactors",
+"journal": "Fusion Sci. Technol. 44, 117–126",
+"doi": "10.13182/fst03-a320",
+"tag": "Films"
+},
+{
+"year": 2003,
+"authors": "S. Shin, F. F. Abdelall, D. Juric, S. I. Abdel-Khalik, M. Yoda, D. L. Sadowski",
+"title": "Fluid dynamic aspects of the porous wetted wall protection scheme for IFE reactors",
+"journal": "Fusion Sci. Technol. 43, 366–377",
+"doi": "10.13182/fst03-a280",
+"tag": "Films"
+},
+{
+"year": 2003,
+"authors": "S. Shin, D. Juric, S. I. Abdel-Khalik",
+"title": "Hydrodynamic stability of the porous wetted wall protection schemes in IFE reactors",
+"journal": "Fusion Eng. Des. 65, 611–627",
+"doi": "10.1016/s0920-3796(03)00050-4",
+"tag": "Films"
+},
+{
+"year": 2002,
+"authors": "S. Shin, D. Juric",
+"title": "Modeling three-dimensional multiphase flow using a level contour reconstruction method for front tracking without connectivity",
+"journal": "J. Comput. Phys. 180, 427–470",
+"doi": "10.1006/jcph.2002.7086",
+"tag": "Methods"
+},
+{
+"year": 2000,
+"authors": "S. Shin, D. Juric",
+"title": "Computation of microstructure in solidification with fluid convection",
+"journal": "J. Mech. Behav. Mater. 11, 313–320",
+"doi": null,
+"tag": "Solidification"
+}
+]

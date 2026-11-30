@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLUE Solver · MFDL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px;margin:28px 0 0;padding:0;list-style:none}
+.feat li{padding:14px 0;border-top:1px solid rgba(255,255,255,.22);font-size:16px;color:#e3ecfb}
+.feat b{display:block;font:700 17px Manrope,system-ui,sans-serif;color:#fff;margin-bottom:2px}
+.cat{font:800 22px Manrope,system-ui,sans-serif;margin:44px 0 0}
+.cat small{font:600 15px Manrope,system-ui,sans-serif;color:var(--mute);margin-left:8px}
+.vg.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.method{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:28px}
+.method .ftw{aspect-ratio:4/3;border-radius:12px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:18px 0 0}
+.steps li{counter-increment:s;position:relative;padding:10px 0 10px 44px;border-bottom:1px solid var(--line);color:var(--mute)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--hb);color:#fff;display:grid;place-items:center;font:800 14px Manrope,system-ui,sans-serif}
+.steps b{color:var(--ink)}
+@media(max-width:980px){.vg.four{grid-template-columns:repeat(3,minmax(0,1fr))}.method{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.feat{grid-template-columns:minmax(0,1fr)}.vg.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body data-page="blue">
+
+<section class="phead"><img src="img/p-headbutt.webp" alt=""><div class="wrap">
+ <h1>BLUE Solver</h1>
+ <p>A Solver for Massively Parallel Direct Numerical Simulation of Three-Dimensional Multiphase Flows</p>
+ <p style="font-size:16px;margin-top:8px">S. Shin (Hongik University) · J. Chergui, D. Juric (LISN-CNRS, France)</p>
+ <div class="jump"><a href="#overview">Overview</a><a href="#method">Method</a><a href="#bench">Benchmark Tests</a><a href="#samples">Sample Tests</a><a href="#refs">References</a></div>
+</div></section>
+
+<section class="band blue" id="overview"><div class="wrap">
+ <h2>Overview</h2>
+ <p class="lead"><span class="ko">BLUE는 임의로 변형되는 계면의 파열과 합체를 포함한 3차원 비압축성 다상유동의 운동량·열·물질전달을 계산하는 병렬 Front Tracking 솔버입니다. 저자들이 표준 Fortran 2003으로 직접 작성했습니다.</span><span class="en">BLUE is a parallel interface front-tracking solver for 3D incompressible multiphase momentum, heat and mass transfer, with arbitrarily deformable interfaces including rupture and coalescence. It is written by the authors in standard Fortran 2003.</span></p>
+ <div class="stats">
+  <div><b>131,072</b><span>cores tested (MPI)</span></div>
+  <div><b>3D</b><span>parallel front tracking</span></div>
+  <div><b>F2003</b><span>modules, derived types</span></div>
+ </div>
+ <ul class="feat">
+  <li><b>Interface tracking</b><span class="ko">Level Contour Reconstruction 기반 병렬 front tracking, 파열·합체 자동 처리</span><span class="en">Parallel LCRM front tracking with automatic rupture and coalescence</span></li>
+  <li><b>Flow solver</b><span class="ko">엇갈림 격자 위 MAC/투영법</span><span class="en">MAC / projection method on a staggered grid</span></li>
+  <li><b>Velocity, temperature, species</b><span class="ko">병렬 GMRES 불연속 계수 Helmholtz 솔버</span><span class="en">Parallel GMRES discontinuous-coefficient Helmholtz solver</span></li>
+  <li><b>Pressure</b><span class="ko">병렬 multigrid/GMRES 불연속 밀도 Poisson 솔버</span><span class="en">Parallel multigrid / GMRES discontinuous-density Poisson solver</span></li>
+  <li><b>Contact lines</b><span class="ko">이동 고체와 이력 현상을 포함한 접촉 모델</span><span class="en">Immersed moving solids with a contact model including hysteresis</span></li>
+  <li><b>Phase change</b><span class="ko">미세액막 증발 모델 포함</span><span class="en">Including a microlayer evaporation model</span></li>
+  <li><b>Surfactants</b><span class="ko">가용성 계면활성제와 마랑고니 효과, 표면 점성</span><span class="en">Soluble surfactant with Marangoni effect and surface viscosity</span></li>
+  <li><b>Solids</b><span class="ko">강제 운동·FSI 고체, 변형 고체, 충격량 기반 충돌 모델</span><span class="en">Forced and FSI solids, deformable solids, impulse-based collisions</span></li>
+  <li><b>Fluids &amp; forces</b><span class="ko">비뉴턴 유체, 코리올리·원심력</span><span class="en">Non-Newtonian fluids, Coriolis and centrifugal forces</span></li>
+  <li><b>Parallelization</b><span class="ko">MPI 영역 분할</span><span class="en">Domain decomposition with MPI</span></li>
+ </ul>
+</div></section>
+
+<section class="band" id="method"><div class="wrap">
+ <h2>Level Contour Reconstruction Method</h2>
+ <p class="lead">Level Set + Front Tracking</p>
+ <div class="method">
+  <div>
+   <p style="color:var(--mute);margin:0"><span class="ko">계면은 라그랑주 front 요소로 추적하지만, 요소 간 연결정보를 관리하지 않습니다. 대신 주기적으로 오일러 격자 위의 거리 함수에서 계면의 등고선을 다시 그려 front를 재구성합니다. 그래서 3차원에서도 파열과 합체가 별도 처리 없이 자연스럽게 일어나고, 대규모 병렬화가 쉬워집니다.</span><span class="en">The interface is tracked with Lagrangian front elements, but without maintaining connectivity between them. The front is periodically rebuilt from a level contour of a distance function on the Eulerian grid, so rupture and coalescence happen naturally in 3D and the method parallelizes easily.</span></p>
+   <ol class="steps">
+    <li><b>Advect</b> <span class="ko">— 계면 요소를 유속으로 이동</span><span class="en">— move front elements with the flow</span></li>
+    <li><b>Distance function</b> <span class="ko">— front에서 격자 위 거리 함수 계산</span><span class="en">— compute a distance field on the grid from the front</span></li>
+    <li><b>Reconstruct</b> <span class="ko">— 등고선에서 새 front를 그림 (연결정보 불필요)</span><span class="en">— redraw the front from the level contour (no connectivity)</span></li>
+    <li><b>Surface tension</b> <span class="ko">— front에서 표면장력 계산, 가짜 유동을 기계 오차 수준으로 억제</span><span class="en">— compute surface tension on the front; spurious currents at machine precision</span></li>
+   </ol>
+  </div>
+  <div class="ftw" data-ft></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="bench"><div class="wrap">
+ <h2>Benchmark Tests</h2>
+ <p class="lead"><span class="ko">코드 정확도 검증을 위한 표준 문제들입니다.</span><span class="en">Standard problems used to verify the accuracy of the code.</span></p>
+ <div class="vg four" data-g="bench"></div>
+</div></section>
+
+<section class="band" id="samples"><div class="wrap">
+ <h2>Sample Tests</h2>
+ <div class="cat">Regular Two-Phase Flows</div><div class="vg four" data-g="regular"></div>
+ <div class="cat">Static Objects</div><div class="vg four" data-g="static"></div>
+ <div class="cat">Moving Objects</div><div class="vg four" data-g="moving"></div>
+ <div class="cat">Moving Objects <small>STL input</small></div><div class="vg four" data-g="stl"></div>
+</div></section>
+
+<section class="band alt" id="refs"><div class="wrap">
+ <h2>References</h2>
+ <ul class="pubs" id="refs-list" style="margin-top:20px"></ul>
+</div></section>
+
+<script>
+{
+ const vid=n=>'<video data-auto muted loop playsinline preload="none" poster="media/'+n+'.jpg" src="media/'+n+'.mp4"></video>';
+ const G={
+  bench:[['b-rise','Single bubble rise in stagnant liquid'],['s-marangoni','Marangoni migration of a single droplet'],['k-impact','Drop impact on a flat surface'],['k-dam','Dam breaking'],['k-sphere','Falling solid sphere in stagnant fluid'],['k-sphere-front','Falling solid sphere through a two-phase front'],['k-box','Falling rectangular box on a liquid pool'],['k-wedge','Falling solid wedge on a liquid pool']],
+  regular:[['b-top','Bubble rise with top surface'],['g-bouncing','Couder bouncing droplet'],['g-splash-film','Droplet splash on a thin liquid film'],['f-plane','Faraday instability'],['s-shear','Droplet in shear flow with surfactant transport'],['g-drop-pool','Drop splash on a liquid pool'],['b-half','Half bubble rise with top surface'],['f-sphere','Faraday instability on a sphere'],['s-pinch','Breakup of a liquid bridge'],['g-torus','Evolution of a liquid torus'],['c-jump','Coalescence-induced jumping droplet on a SHPo surface'],['g-filling','Filling a box from a top opening']],
+  static:[['c-cyl','Drop impacting on a SHPo cylinder'],['s-shaker','Shaking of liquid in a cylinder'],['s-fin','Falling drop on a single fin'],['d-sphere','Drop impact on a sphere'],['c-fins','Two droplets falling on four rectangular fins'],['d-wire','Droplet falling on a wire mesh'],['s-cavity','Gas-filled cavity in micro-channel flow'],['s-nozzle','Liquid injection from a nozzle with surfactant transport']],
+  moving:[['d-candy','Falling candy on a liquid pool'],['m-paddle','Moving paddle in a liquid pool'],['d-multi','Falling multi-body (sphere + paddle)'],['m-paddles','Rotating paddles with a floating sphere'],['m-ellipsoid','Falling ellipsoid'],['m-two','Interaction of two solid particles'],['m-wave','Wave generation with a vertical plate and floating sphere']],
+  stl:[['t-propeller','Rotating propeller'],['t-impeller','Rotating impeller in a liquid pool'],['d-boat','Falling boat on a slanted liquid pool']]
+ };
+ document.querySelectorAll('[data-g]').forEach(el=>{el.innerHTML=G[el.dataset.g].map(g=>'<figure>'+vid(g[0])+'<figcaption>'+g[1]+'</figcaption></figure>').join('')});
+ const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+ fetch('data/publications.json').then(r=>r.json()).then(P=>{
+  document.getElementById('refs-list').innerHTML=P.filter(p=>p.tag==='Methods').sort((a,b)=>a.year-b.year).map(p=>'<li>'+esc(p.authors).replace('S. Shin','<b>S. Shin</b>')+' ('+p.year+'), <a class="pt" href="'+(p.doi?'https://doi.org/'+esc(p.doi):'https://scholar.google.com/scholar?q='+encodeURIComponent(p.title))+'">'+esc(p.title)+'</a>, <em>'+esc(p.journal)+'</em></li>').join('');
+ });
+}
+</script>
+<script src="site.js"></script>
+</body>
+</html>
