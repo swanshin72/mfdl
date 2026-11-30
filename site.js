@@ -11,7 +11,7 @@
 
  // shared footer
  const ft=document.createElement('footer');ft.id='contact';
- ft.innerHTML='<div class="wrap"><div><b>Multi-Fluid Dynamics Lab</b><p><span class="ko">홍익대학교 기계시스템디자인공학과</span><span class="en">Dept. of Mechanical &amp; System Design Engineering, Hongik University</span></p><p><span class="ko">04066 서울특별시 마포구 와우산로 94</span><span class="en">94 Wausan-ro, Mapo-gu, Seoul 04066, Korea</span></p></div><div><p><a href="https://www.hongik.ac.kr/kr/index.do">Hongik University ↗</a></p><p><a href="blue.html">BLUE Solver</a></p><p style="font-size:13px;opacity:.75">Design sample · Images © MFDL and collaborators</p></div></div>';
+ ft.innerHTML='<div class="wrap"><div><b>Multi-Fluid Dynamics Lab</b><p><span class="ko">홍익대학교 기계시스템디자인공학과</span><span class="en">Dept. of Mechanical &amp; System Design Engineering, Hongik University</span></p><p><span class="ko">04066 서울특별시 마포구 와우산로 94</span><span class="en">94 Wausan-ro, Mapo-gu, Seoul 04066, Korea</span></p></div><div><p><a href="https://www.hongik.ac.kr/kr/index.do">Hongik University ↗</a></p><p><a href="blue.html">BLUE Solver</a></p><p style="font-size:13px;opacity:.75">© Multi-Fluid Dynamics Lab, Hongik University. Images © MFDL and collaborators</p></div></div>';
  document.body.append(ft);
 
  // front-tracking schematic
