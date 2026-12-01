@@ -31,7 +31,7 @@
   Lst.innerHTML=yrs.map(y=>'<div class="yr">'+esc(y)+'</div><ul class="pubs">'+rows.filter(r=>r.year===y).map(r=>'<li>'+esc(r.authors).replace('S. Shin','<b>S. Shin</b>')+', <a class="pt" href="'+esc(link(r))+'">'+esc(r.title)+'</a>, <em>'+esc(r.journal)+'</em>'+(r.doi?' <a class="doi" href="'+esc(link(r))+'">DOI ↗</a>':'')+'<span class="ptag">'+esc(r.tag)+'</span></li>').join('')+'</ul>').join('');
  };
  F.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.t;draw()});
- fetch('data/publications.json').then(r=>r.json()).then(d=>{P=d.sort((a,b)=>b.year-a.year);
+ fetch('data/publications.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{P=d.sort((a,b)=>b.year-a.year);
   const order=['Wetting','Surfactants','Faraday','Microfluidics','Drop–Solid','Methods','Bubbles','Films','Moving solids','Mixing','Splashes & Jets','Solidification','Energy & Thermal','Manufacturing','Fusion','Other'];
   tags=['All',...order.filter(t=>P.some(p=>p.tag===t)),...[...new Set(P.map(p=>p.tag))].filter(t=>!order.includes(t))];
   document.getElementById('count').textContent=P.length;draw()}).catch(()=>{Lst.innerHTML='<p class="note">Could not load the publication list.</p>'});

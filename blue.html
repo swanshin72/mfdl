@@ -104,7 +104,7 @@
  };
  document.querySelectorAll('[data-g]').forEach(el=>{el.innerHTML=G[el.dataset.g].map(g=>'<figure>'+vid(g[0])+'<figcaption>'+g[1]+'</figcaption></figure>').join('')});
  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
- fetch('data/publications.json').then(r=>r.json()).then(P=>{
+ fetch('data/publications.json',{cache:'no-cache'}).then(r=>r.json()).then(P=>{
   document.getElementById('refs-list').innerHTML=P.filter(p=>p.tag==='Methods').sort((a,b)=>a.year-b.year).map(p=>'<li>'+esc(p.authors).replace('S. Shin','<b>S. Shin</b>')+' ('+p.year+'), <a class="pt" href="'+(p.doi?'https://doi.org/'+esc(p.doi):'https://scholar.google.com/scholar?q='+encodeURIComponent(p.title))+'">'+esc(p.title)+'</a>, <em>'+esc(p.journal)+'</em></li>').join('');
  });
 }

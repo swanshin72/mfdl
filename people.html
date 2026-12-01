@@ -78,14 +78,14 @@
 {
  const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
  const person='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7.3 8.5-7.3s7.9 2.7 8.5 7.3z"/></svg>';
- fetch('data/members.json').then(r=>r.json()).then(d=>{
+ fetch('data/members.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
   const all=d.groups.flatMap(g=>g.members);
   document.getElementById('mcount').textContent=all.length||'';
   document.getElementById('mlist').innerHTML=all.map(m=>'<li class="mcard"><div class="av2">'+(m.photo?'<img src="img/people/'+esc(m.photo)+'" alt="">':person)+'</div><div><b>'+esc(m.name_en)+'<span class="ko-name">'+esc(m.name_ko)+'</span></b><div class="topic">'+esc(m.topic)+'</div></div><span class="deg'+(m.degree==='Undergraduate'?' ug':'')+'">'+esc(m.degree==='Undergraduate'?'Undergraduate Researcher':m.degree+' Student')+'</span></li>').join('');
   document.getElementById('acount').textContent=d.alumni.length||'';
   document.getElementById('alist').innerHTML=d.alumni.map(a=>'<li>'+esc(a.name_ko)+'<span>'+esc(a.name_en)+'</span></li>').join('');
  });
- fetch('data/collaborators.json').then(r=>r.json()).then(C=>{
+ fetch('data/collaborators.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{
   const stop=['University','Institute','of','College','Université'];
   const mono=o=>o.split(/[\s,]+/).filter(w=>/^[A-Z]/.test(w)&&!stop.includes(w)).map(w=>w.split('-')[0]).map(w=>w.length<=5&&w===w.toUpperCase()?w:w[0]).join('').slice(0,5);
   document.getElementById('clist').innerHTML=C.map(c=>'<li><div class="logo" style="background:'+esc(c.color||'')+'">'+(c.logo?'<img src="img/logos/'+esc(c.logo)+'" alt="'+esc(c.org)+'">':esc(c.abbr||mono(c.org)))+'</div><div><b>'+esc(c.org)+'</b><span>'+esc(c.people)+(c.country?' · '+esc(c.country):'')+'</span></div></li>').join('');
