@@ -1,93 +1,22 @@
 [
  {
-  "key": "cnrs",
-  "org": "LISN-CNRS, Université Paris-Saclay",
-  "country": "France",
-  "people": "J. Chergui, D. Juric",
-  "note": "BLUE co-developers",
-  "logo": "",
-  "abbr": "CNRS",
-  "color": "#1b3f8b"
- },
- {
   "key": "imperial",
   "org": "Imperial College London",
   "country": "UK",
   "people": "O. K. Matar, L. Kahouadji, D. Panda, A. M. Abdal, M. Shams",
-  "logo": "",
   "abbr": "ICL",
-  "color": "#0f2f5f"
- },
- {
-  "key": "cambridge",
-  "org": "University of Cambridge",
-  "country": "UK",
-  "people": "C. P. Caulfield, D. Juric",
+  "color": "#0f2f5f",
   "logo": "",
-  "abbr": "CAM",
-  "color": "#2b6f6a"
+  "url": "https://www.imperial.ac.uk"
  },
  {
-  "key": "oxford",
-  "org": "University of Oxford",
-  "country": "UK",
-  "people": "A. A. Castrejón-Pita",
-  "logo": "",
-  "abbr": "OX",
-  "color": "#14305a"
- },
- {
-  "key": "qmul",
-  "org": "Queen Mary University of London",
-  "country": "UK",
-  "people": "J. R. Castrejón-Pita",
-  "logo": "",
-  "abbr": "QMUL",
-  "color": "#3c2a6b"
- },
- {
-  "key": "ucl",
-  "org": "University College London",
-  "country": "UK",
-  "people": "P. Angeli",
-  "logo": "",
-  "abbr": "UCL",
-  "color": "#3b3b3b"
- },
- {
-  "key": "espci",
-  "org": "PMMH, ESPCI Paris",
+  "key": "cnrs",
+  "org": "LISN-CNRS, Université Paris-Saclay",
   "country": "France",
-  "people": "L. S. Tuckerman",
+  "people": "J. Chergui, D. Juric — BLUE co-developers",
+  "abbr": "CNRS",
+  "color": "#1b3f8b",
   "logo": "",
-  "abbr": "ESPCI",
-  "color": "#7a1f3d"
- },
- {
-  "key": "mit",
-  "org": "Massachusetts Institute of Technology",
-  "country": "USA",
-  "people": "L. Bourouiba",
-  "logo": "",
-  "abbr": "MIT",
-  "color": "#8a1d2c"
- },
- {
-  "key": "kit",
-  "org": "Karlsruhe Institute of Technology",
-  "country": "Germany",
-  "people": "O. Deutschmann",
-  "logo": "",
-  "abbr": "KIT",
-  "color": "#00876c"
- },
- {
-  "key": "gatech",
-  "org": "Georgia Institute of Technology",
-  "country": "USA",
-  "people": "S. I. Abdel-Khalik",
-  "logo": "",
-  "abbr": "GT",
-  "color": "#8a6d1f"
+  "url": "https://www.lisn.upsaclay.fr"
  }
 ]

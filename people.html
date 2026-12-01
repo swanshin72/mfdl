@@ -88,7 +88,7 @@
  fetch('data/collaborators.json',{cache:'no-cache'}).then(r=>r.json()).then(C=>{
   const stop=['University','Institute','of','College','Université'];
   const mono=o=>o.split(/[\s,]+/).filter(w=>/^[A-Z]/.test(w)&&!stop.includes(w)).map(w=>w.split('-')[0]).map(w=>w.length<=5&&w===w.toUpperCase()?w:w[0]).join('').slice(0,5);
-  document.getElementById('clist').innerHTML=C.map(c=>'<li><div class="logo" style="background:'+esc(c.color||'')+'">'+(c.logo?'<img src="img/logos/'+esc(c.logo)+'" alt="'+esc(c.org)+'">':esc(c.abbr||mono(c.org)))+'</div><div><b>'+esc(c.org)+'</b><span>'+esc(c.people)+(c.country?' · '+esc(c.country):'')+'</span></div></li>').join('');
+  document.getElementById('clist').innerHTML=C.map(c=>'<li><div class="logo" style="background:'+esc(c.color||'')+'">'+(c.logo?'<img src="img/logos/'+esc(c.logo)+'" alt="'+esc(c.org)+'">':esc(c.abbr||mono(c.org)))+'</div><div><b>'+(c.url?'<a href="'+esc(c.url)+'" style="text-decoration:none">'+esc(c.org)+' ↗</a>':esc(c.org))+'</b><span>'+esc(c.people)+(c.country?' · '+esc(c.country):'')+'</span></div></li>').join('');
  });
 }
 </script>
