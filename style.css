@@ -152,3 +152,4 @@ footer p{margin:6px 0;font-size:15px}
 @media(prefers-reduced-motion:reduce){.hero>img{animation:none}.m img{transition:none}html{scroll-behavior:auto}}
 .pubs a.pt{color:inherit;text-decoration:none;font-weight:600}.pubs a.pt:hover{text-decoration:underline;color:var(--hb)}.pubs a.doi{font:700 13px Manrope,system-ui,sans-serif;color:var(--hb);text-decoration:none;margin-left:6px;white-space:nowrap}:root[data-theme=dark] .pubs a.doi{color:var(--accent)}
 .cv.mem li{grid-template-columns:minmax(0,12em) minmax(0,1fr)}.cv.mem b{font:700 16px Manrope,system-ui,sans-serif;color:var(--ink);white-space:normal}
+.phead.bright img{opacity:.9}.phead.bright::after{background:linear-gradient(90deg,rgba(18,34,62,.82) 0%,rgba(18,34,62,.35) 45%,rgba(18,34,62,.05) 100%)}
