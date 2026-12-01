@@ -8,43 +8,88 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+.pi{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;margin-top:32px}
+.pi img{width:100%;aspect-ratio:439/557;object-fit:cover;border-radius:14px;box-shadow:0 20px 50px rgba(10,30,70,.18)}
+.pi h3{font-size:30px}
+.pi .role{color:var(--mute);margin-top:6px;font-size:17px}
+.pi .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pi .tags span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--bg2);color:var(--ink)}
+.sec{margin-top:clamp(56px,7vw,88px)}
+.sec>h2{display:flex;align-items:baseline;gap:12px}
+.sec>h2 small{font:600 16px Manrope,system-ui,sans-serif;color:var(--mute)}
+.mlist{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.mcard{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:20px;align-items:center;padding:16px 20px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.mcard .av2{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#dfe8f7,#c7d6ef);overflow:hidden}
+:root[data-theme=dark] .mcard .av2{background:linear-gradient(135deg,#22324f,#1a2740)}
+.mcard .av2 img{width:100%;height:100%;object-fit:cover}
+.mcard .av2 svg{width:40px;height:40px;fill:#7f97bf}
+.mcard b{display:block;font:700 19px Manrope,system-ui,sans-serif}
+.mcard .ko-name{font-size:15px;color:var(--mute);margin-left:8px;font-weight:500}
+.mcard .topic{color:var(--mute);font-size:15px;margin-top:2px}
+.mcard .deg{font:700 13px Manrope,system-ui,sans-serif;padding:5px 12px;border-radius:999px;background:var(--hb);color:#fff;white-space:nowrap}
+.mcard .deg.ug{background:var(--bg2);color:var(--ink)}
+.alum{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.alum li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.alum li span{color:var(--mute);font-size:14px;margin-left:6px}
+.collab{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.collab li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;padding:14px 18px;border:1px solid var(--line);border-radius:14px}
+.logo{width:64px;height:64px;border-radius:12px;display:grid;place-items:center;font:800 15px Manrope,system-ui,sans-serif;color:#fff;letter-spacing:.02em;overflow:hidden;background:var(--hb)}
+.logo img{width:100%;height:100%;object-fit:contain;background:#fff;padding:6px}
+.collab b{display:block;font:700 17px Manrope,system-ui,sans-serif}
+.collab span{color:var(--mute);font-size:15px}
+@media(max-width:980px){.alum{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.pi{grid-template-columns:minmax(0,1fr)}.pi img{max-width:260px}.alum{grid-template-columns:repeat(2,minmax(0,1fr))}.collab{grid-template-columns:minmax(0,1fr)}.mcard{grid-template-columns:56px minmax(0,1fr)}.mcard .av2{width:56px;height:56px}.mcard .deg{grid-column:2;justify-self:start}}
+</style>
 </head>
 <body data-page="people">
 <section class="phead"><img src="img/p-coalesce.webp" alt="" style="object-position:50% 40%"><div class="wrap">
  <h1>People</h1>
+ <div class="jump"><a href="#pi">Principal Investigator</a><a href="#members">Members</a><a href="#alumni">Alumni</a><a href="#collab">Collaborators</a></div>
 </div></section>
-<section class="band"><div class="wrap two">
- <div>
+
+<section class="band"><div class="wrap">
+ <div id="pi">
   <h2>Principal Investigator</h2>
-  <div class="prof" style="margin-top:28px"><div class="av">SS</div><div><h3><span class="ko">신승원 교수</span><span class="en">Prof. Seungwon Shin</span></h3><div style="color:var(--mute)"><span class="ko">홍익대학교 기계시스템디자인공학과</span><span class="en">Mechanical &amp; System Design Engineering, Hongik University</span></div></div></div>
-  <ul class="cv">
-   <li><b>2017–</b><span class="ko">홍익대학교 교수 (2005년 부임)</span><span class="en">Professor, Hongik University (since 2005)</span></li>
-   <li><b>2002–2005</b><span class="ko">Georgia Tech 박사후연구원·연구원</span><span class="en">Postdoc and research engineer, Georgia Tech</span></li>
-   <li><b>2002</b><span class="ko">Ph.D., Georgia Tech (지도교수 D. Juric)</span><span class="en">Ph.D., Georgia Tech (advisor D. Juric)</span></li>
-   <li><b>1995, 1998</b><span class="ko">학사·석사, 서울대학교 기계공학</span><span class="en">B.S. and M.S., Seoul National University</span></li>
-  </ul>
+  <div class="pi">
+   <img src="img/pi.webp" alt="Prof. Seungwon Shin">
+   <div>
+    <h3><span class="ko">신승원 교수</span><span class="en">Prof. Seungwon Shin</span></h3>
+    <div class="role"><span class="ko">홍익대학교 기계시스템디자인공학과</span><span class="en">Department of Mechanical &amp; System Design Engineering, Hongik University</span></div>
+    <div class="tags"><span>Multiphase flow DNS</span><span>Interface tracking (LCRM)</span><span>Contact lines</span><span>Surfactants</span><span>Parallel computing</span></div>
+    <ul class="cv">
+     <li><b>2017–</b><span class="ko">홍익대학교 교수 (조교수 2005–2012, 부교수 2012–2017)</span><span class="en">Professor, Hongik University (Assistant 2005–2012, Associate 2012–2017)</span></li>
+     <li><b>2004–2005</b><span class="ko">Georgia Tech 연구원</span><span class="en">Research Engineer, Georgia Tech</span></li>
+     <li><b>2002–2004</b><span class="ko">Georgia Tech 박사후연구원</span><span class="en">Postdoctoral Fellow, Georgia Tech</span></li>
+     <li><b>2002</b><span class="ko">Ph.D., Georgia Tech 기계공학 (지도교수 D. Juric)</span><span class="en">Ph.D., Mechanical Engineering, Georgia Tech (advisor D. Juric)</span></li>
+     <li><b>1998</b><span class="ko">석사, 서울대학교 기계공학</span><span class="en">M.S., Mechanical Engineering, Seoul National University</span></li>
+     <li><b>1995</b><span class="ko">학사, 서울대학교 기계공학</span><span class="en">B.S., Mechanical Engineering, Seoul National University</span></li>
+    </ul>
+   </div>
+  </div>
  </div>
- <div>
-  <h2>Members</h2>
-  <div id="members" style="margin-top:28px"></div>
-  <h2 style="margin-top:48px">Collaborators</h2>
-  <ul class="cv">
-   <li><b>LISN-CNRS</b><span>J. Chergui, D. Juric — BLUE</span></li>
-   <li><b>Imperial</b><span>O. K. Matar group</span></li>
-  </ul>
- </div>
+
+ <div class="sec" id="members"><h2>Members <small id="mcount"></small></h2><ul class="mlist" id="mlist"></ul></div>
+ <div class="sec" id="alumni"><h2>Alumni <small id="acount"></small></h2><ul class="alum" id="alist"></ul></div>
+ <div class="sec" id="collab"><h2>Collaborators</h2><ul class="collab" id="clist"></ul></div>
 </div></section>
+
 <script>
 {
- const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
- const el=document.getElementById('members');
- const card=m=>'<li><b>'+esc(m.name_en)+'</b><span>'+(m.name_ko?'<span class="ko">'+esc(m.name_ko)+'</span>':'')+(m.topic?' '+esc(m.topic):'')+(m.year?' · '+esc(m.year):'')+'</span></li>';
+ const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+ const person='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.6-4.6 4.1-7.3 8.5-7.3s7.9 2.7 8.5 7.3z"/></svg>';
  fetch('data/members.json').then(r=>r.json()).then(d=>{
-  const g=d.groups.filter(x=>x.members.length);
-  let h=g.map(x=>'<h3 style="margin-top:20px">'+esc(x.title)+'</h3><ul class="cv mem">'+x.members.map(card).join('')+'</ul>').join('');
-  if(d.alumni&&d.alumni.length)h+='<h3 style="margin-top:28px">Alumni</h3><ul class="cv mem">'+d.alumni.map(card).join('')+'</ul>';
-  el.innerHTML=h||'<div class="ph"><span class="ko">구성원 명단은 연구실 현황 문서가 들어오면 자동으로 채워집니다.</span><span class="en">The member list will be filled in automatically from the lab status file.</span></div>';
- }).catch(()=>{el.innerHTML='<p class="note">Could not load members.</p>'});
+  const all=d.groups.flatMap(g=>g.members);
+  document.getElementById('mcount').textContent=all.length||'';
+  document.getElementById('mlist').innerHTML=all.map(m=>'<li class="mcard"><div class="av2">'+(m.photo?'<img src="img/people/'+esc(m.photo)+'" alt="">':person)+'</div><div><b>'+esc(m.name_en)+'<span class="ko-name">'+esc(m.name_ko)+'</span></b><div class="topic">'+esc(m.topic)+'</div></div><span class="deg'+(m.degree==='Undergraduate'?' ug':'')+'">'+esc(m.degree==='Undergraduate'?'Undergraduate Researcher':m.degree+' Student')+'</span></li>').join('');
+  document.getElementById('acount').textContent=d.alumni.length||'';
+  document.getElementById('alist').innerHTML=d.alumni.map(a=>'<li>'+esc(a.name_ko)+'<span>'+esc(a.name_en)+'</span></li>').join('');
+ });
+ fetch('data/collaborators.json').then(r=>r.json()).then(C=>{
+  const stop=['University','Institute','of','College','Université'];
+  const mono=o=>o.split(/[\s,]+/).filter(w=>/^[A-Z]/.test(w)&&!stop.includes(w)).map(w=>w.split('-')[0]).map(w=>w.length<=5&&w===w.toUpperCase()?w:w[0]).join('').slice(0,5);
+  document.getElementById('clist').innerHTML=C.map(c=>'<li><div class="logo" style="background:'+esc(c.color||'')+'">'+(c.logo?'<img src="img/logos/'+esc(c.logo)+'" alt="'+esc(c.org)+'">':esc(c.abbr||mono(c.org)))+'</div><div><b>'+esc(c.org)+'</b><span>'+esc(c.people)+(c.country?' · '+esc(c.country):'')+'</span></div></li>').join('');
+ });
 }
 </script>
 <script src="site.js"></script>

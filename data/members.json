@@ -1,9 +1,160 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
+ "source": "sites.google.com/site/swanshin72/lab-members",
  "groups": [
-  {"title": "Ph.D. Students", "members": []},
-  {"title": "M.S. Students", "members": []},
-  {"title": "Undergraduate Researchers", "members": []}
+  {
+   "title": "Ph.D. Students",
+   "members": []
+  },
+  {
+   "title": "M.S. Students",
+   "members": [
+    {
+     "name_en": "Taejin Ha",
+     "name_ko": "하태진",
+     "degree": "M.S.",
+     "topic": "Two-phase oil filtering",
+     "photo": ""
+    }
+   ]
+  },
+  {
+   "title": "Undergraduate Researchers",
+   "members": [
+    {
+     "name_en": "Woomin Jeong",
+     "name_ko": "정우민",
+     "degree": "Undergraduate",
+     "topic": "General CFD",
+     "photo": ""
+    },
+    {
+     "name_en": "Eunkyul Cho",
+     "name_ko": "조은결",
+     "degree": "Undergraduate",
+     "topic": "General CFD",
+     "photo": ""
+    },
+    {
+     "name_en": "Heewon Guwon",
+     "name_ko": "권희원",
+     "degree": "Undergraduate",
+     "topic": "General CFD",
+     "photo": ""
+    },
+    {
+     "name_en": "Hanbin Lee",
+     "name_ko": "이한빈",
+     "degree": "Undergraduate",
+     "topic": "General CFD",
+     "photo": ""
+    },
+    {
+     "name_en": "Jiho Lee",
+     "name_ko": "이지호",
+     "degree": "Undergraduate",
+     "topic": "General CFD",
+     "photo": ""
+    }
+   ]
+  }
  ],
- "alumni": []
+ "alumni": [
+  {
+   "name_ko": "이수윤",
+   "name_en": "Su-yoon Lee"
+  },
+  {
+   "name_ko": "박주현",
+   "name_en": "Ju-hyun Park"
+  },
+  {
+   "name_ko": "유한정",
+   "name_en": "Han-jung Yoo"
+  },
+  {
+   "name_ko": "이동균",
+   "name_en": "Dong-gyun Lee"
+  },
+  {
+   "name_ko": "윤필영",
+   "name_en": "Pil-young Yoon"
+  },
+  {
+   "name_ko": "주국배",
+   "name_en": "Kook-bae Joo"
+  },
+  {
+   "name_ko": "최무송",
+   "name_en": "Moo-song Choi"
+  },
+  {
+   "name_ko": "윤정노",
+   "name_en": "Jung-roh Yoon"
+  },
+  {
+   "name_ko": "임세화",
+   "name_en": "Sae-hwa Lim"
+  },
+  {
+   "name_ko": "이태규",
+   "name_en": "Tae-gyu Lee"
+  },
+  {
+   "name_ko": "최범준",
+   "name_en": "Beom-joon Choi"
+  },
+  {
+   "name_ko": "최정환",
+   "name_en": "Jung-hwan Choi"
+  },
+  {
+   "name_ko": "이동욱",
+   "name_en": "Dong-wook Lee"
+  },
+  {
+   "name_ko": "최해찬",
+   "name_en": "Hae-chan Choi"
+  },
+  {
+   "name_ko": "윤익로",
+   "name_en": "Ik-rho Yoon"
+  },
+  {
+   "name_ko": "김예지",
+   "name_en": "Yae-ji Kim"
+  },
+  {
+   "name_ko": "최재호",
+   "name_en": "Jae-ho Choi"
+  },
+  {
+   "name_ko": "박진성",
+   "name_en": "Jin-sung Park"
+  },
+  {
+   "name_ko": "박경근",
+   "name_en": "Kyung-geun Park"
+  },
+  {
+   "name_ko": "이채원",
+   "name_en": "Chae-won Lee"
+  },
+  {
+   "name_ko": "김찬호",
+   "name_en": "Chan-ho Kim"
+  },
+  {
+   "name_ko": "서우석",
+   "name_en": "Wooseok Seo"
+  },
+  {
+   "name_ko": "최근혁",
+   "name_en": "Geun-hyuk Choi"
+  },
+  {
+   "name_ko": "권예찬",
+   "name_en": "Yechan Guwon"
+  }
+ ]
 }
